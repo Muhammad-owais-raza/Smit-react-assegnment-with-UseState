@@ -10,15 +10,11 @@ function App() {
 
   }
 
-  if (count >= 0) {
-
-    <subpract />
-  }
 
   function subpract() {
-    if (count == 0) {
-      <reset />
 
+    if (count <= 0) {
+      setCount(0);
     } else {
       setCount(count - 1);
     }
