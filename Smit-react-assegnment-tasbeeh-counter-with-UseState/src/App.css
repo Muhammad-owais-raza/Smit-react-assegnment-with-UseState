@@ -1,0 +1,192 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Main Container */
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Counter Card */
+.counter-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 40px 35px;
+  border-radius: 24px;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+}
+
+/* Small Label */
+.counter-label {
+  color: #0d9488;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+/* Heading */
+.counter-heading {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 30px;
+}
+
+/* Count Display */
+.count-box {
+  background: #f0fdfa;
+  border: 1px solid #ccfbf1;
+  border-radius: 20px;
+  padding: 30px 15px;
+  margin-bottom: 30px;
+}
+
+/* Count Number */
+.count-value {
+  font-size: clamp(55px, 12vw, 80px);
+  font-weight: 800;
+  color: #0f766e;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+/* Buttons Container */
+.counter-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+/* Common Button Style */
+.counter-btn,
+.reset-btn {
+  border: none;
+  font-family: inherit;
+  font-size: 25px;
+  font-weight: 700;
+  border-radius: 13px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Plus Button */
+.increase-btn {
+  background: #0f766e;
+  color: #ffffff;
+  padding: 15px;
+}
+
+.increase-btn:hover {
+  background: #115e59;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(15, 118, 110, 0.2);
+}
+
+/* Minus Button */
+.decrease-btn {
+  background: #e2e8f0;
+  color: #334155;
+  padding: 15px;
+}
+
+.decrease-btn:hover {
+  background: #cbd5e1;
+  transform: translateY(-3px);
+}
+
+/* Reset Button */
+.reset-btn {
+  grid-column: 1 / -1;
+  background: #fff1f2;
+  color: #e11d48;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.reset-btn:hover {
+  background: #ffe4e6;
+  transform: translateY(-2px);
+}
+
+/* Button Click Effect */
+.counter-btn:active,
+.reset-btn:active {
+  transform: scale(0.97);
+}
+
+/* Keyboard Focus */
+.counter-btn:focus-visible,
+.reset-btn:focus-visible {
+  outline: 3px solid #5eead4;
+  outline-offset: 3px;
+}
+
+/* Footer */
+.footer-text {
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 28px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .app-container {
+    padding: 16px;
+  }
+
+  .counter-card {
+    padding: 32px 22px;
+    border-radius: 20px;
+  }
+
+  .counter-heading {
+    font-size: 24px;
+  }
+
+  .count-box {
+    padding: 25px 12px;
+  }
+
+  .counter-btn {
+    padding: 13px;
+  }
+}
+
+@media (max-width: 320px) {
+  .counter-card {
+    padding: 25px 16px;
+  }
+
+  .counter-heading {
+    font-size: 21px;
+  }
+
+  .counter-actions {
+    gap: 10px;
+  }
+}
